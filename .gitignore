@@ -1,0 +1,68 @@
+# ============================================================
+# Personal Job-Hunting Workspace & Private Data Protection
+# Prevent accidental commits of real resumes, ledgers, or PII
+# ============================================================
+/my-workspace/
+/workspace/
+/private/
+/personal/
+/local-data/
+/resumes/
+/portfolio-private/
+*.local.md
+*.private.md
+
+# Real resumes, documents, spreadsheets & exported reports
+*.pdf
+*.doc
+*.docx
+*.pages
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.csv
+*.ics
+report.html
+dashboard.html
+/output/
+/exports/
+
+# Secrets, webhooks & environment variables
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+webhook.json
+
+# ============================================================
+# OS, Editor & Runtime Artifacts
+# ============================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows & Linux
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*~
+
+# Editors & IDEs
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+
+# Local script caches (if you build custom extensions)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+*.log
