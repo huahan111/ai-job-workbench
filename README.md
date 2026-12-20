@@ -1,6 +1,6 @@
 # AI Job Workbench · 本地 AI 求职副驾驶工作台
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-orange.svg)](LICENSE)
 [![Local-First](https://img.shields.io/badge/Local--First-Human--in--the--Loop-10b981.svg)](#合规与免责声明)
 [![Works With](https://img.shields.io/badge/Works%20With-WorkBuddy%20%7C%20Claude%20Code%20%7C%20Cursor%20%7C%20Codex%20%7C%20Any%20LLM-6366f1.svg)](#3-分钟快速上手)
 
@@ -93,7 +93,7 @@ ai-job-workbench/
 ├── SKILL.md                      # 核心 Agent 操作协议（初始化、状态机流转、话术规范与安全护栏）
 ├── README.md                     # 项目说明文档（当前文件）
 ├── CONTRIBUTING.md               # 开源贡献指南与合规红线
-├── LICENSE                       # MIT 开源许可证
+├── LICENSE                       # CC BY-NC-SA 4.0 许可证（个人免费自用，禁止未经授权商用）
 ├── .gitignore                    # 本地隐私隔离规则（默认忽略 my-workspace/、private/、简历 PDF/DOCX）
 ├── templates/                    # 4 文件单一事实源模板（内置虚构示例，复制后修改即可用）
 │   ├── 00_工作台总览.md          # 每日入口总览：筛选规则、一票否决项、8:2 双轨策略、简历版本路由表
@@ -154,7 +154,7 @@ ai-job-workbench/
 
 ## 需求反馈与交流
 
-本项目 **100% 开源免费**（MIT License），没有任何付费墙或商业收费项。
+本项目对**个人求职自用与学习完全免费开放**（采用 [CC BY-NC-SA 4.0](LICENSE) 协议，禁止未经作者授权用于卖课、付费社群打包或商业售卖）。
 
 - 如果你是非技术背景，希望未来有更省心的「一键开箱本地版」或「1v1 求职工作台搭建指南」，欢迎通过 GitHub Issues（[提交需求意向](https://github.com/huahan111/ai-job-workbench/issues/new?template=demand-probe.md)）勾选你的卡点，需求集中时我会持续迭代开源版本。
 - 作者目前专注 **AI 产品经理 / 金融×AI 解决方案 / Agent 工作流落地** 方向，如果这套工作台帮到了你，欢迎点个 Star，也欢迎通过 Issue 交流 AI Agent 落地实战或内推机会。

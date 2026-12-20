@@ -1,21 +1,61 @@
-MIT License
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
 
-Copyright (c) 2026 ai-job-workbench contributors
+Copyright (c) 2026 huahan111
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This work ("ai-job-workbench", including all Markdown templates, prompts, skills,
+and documentation in this repository) is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+To view a copy of the full legal code of this license, visit:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+================================================================================
+SUMMARY OF TERMS (非法律正文，以官方完整条款为准)
+================================================================================
+
+You are free to (你可以免费做):
+  - Share: copy and redistribute the material in any medium or format for
+    personal, educational, or non-commercial purposes.
+    （分享：以个人学习、个人求职自用或非商业目的复制和传播本项目）
+  - Adapt: remix, transform, and build upon the material for personal or
+    non-commercial use.
+    （改编：基于本项目进行个人自用或非商业性质的修改与二次创作）
+
+Under the following terms (须遵守以下条件):
+  - Attribution (署名): You must give appropriate credit, provide a link to
+    this repository and the license, and indicate if changes were made.
+  - NonCommercial (非商业性使用): You may NOT use the material, templates,
+    prompts, or derivative packages for commercial purposes — including but
+    not limited to reselling templates/prompts, bundling into paid courses,
+    paid communities, SaaS products, or commercial consulting kits — without
+    prior written authorization from the copyright holder (huahan111).
+    （未经作者书面授权，禁止将本项目及其模板、提示词或衍生包用于任何商业用途，
+    包括但不限于直接售卖、打包进付费课程/知识星球/付费社群、封装为收费 SaaS
+    或商业咨询交付包。）
+  - ShareAlike (相同方式共享): If you remix, transform, or build upon the
+    material and distribute your contributions, you must distribute them under
+    the same CC BY-NC-SA 4.0 license.
+
+Commercial Licensing (商业授权):
+  - The copyright holder (huahan111) retains full commercial rights to this
+    work. For commercial licensing inquiries, please open an issue or contact
+    the repository owner directly.
+
+================================================================================
+DISCLAIMER OF WARRANTIES AND LIMITATION OF LIABILITY (免责声明)
+================================================================================
+
+UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE EXTENT POSSIBLE,
+THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS AND AS-AVAILABLE, AND MAKES NO
+REPRESENTATIONS OR WARRANTIES OF ANY KIND CONCERNING THE LICENSED MATERIAL,
+WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION,
+WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS, ACCURACY, OR THE PRESENCE
+OR ABSENCE OF ERRORS, WHETHER OR NOT KNOWN OR DISCOVERABLE.
+
+IN NO EVENT WILL THE LICENSOR BE LIABLE ON ANY LEGAL THEORY (INCLUDING, WITHOUT
+LIMITATION, NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT,
+INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES, COSTS,
+EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR USE OF THE LICENSED
+MATERIAL, EVEN IF THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+LOSSES, COSTS, EXPENSES, OR DAMAGES.
